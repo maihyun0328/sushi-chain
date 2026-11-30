@@ -10,7 +10,7 @@ public class KeyboardScrollComponent : MonoBehaviour
     int SongsCount;
     SongList SongsInfo;
     ScoreList ScoreInfo;
-    const float SPEED = 5f;
+    const float SPEED = 10f;
     const int SCROLL_STEP = 130;
     const float OFFSET = 0.1f;
     const int STAR_COUNT = 5;
