@@ -137,7 +137,8 @@ public class GameManager : MonoBehaviour
         if(isTutorialStarting) return;
         isTutorialStarting = true;
         YarnSpinnerManager.i.dialogueRunner.gameObject.SetActive(true);
-        UIManager.i.Transition(UIManager.i.Title, UIManager.i.Tutorial.gameObject);
+        if(UIManager.i.Title.activeSelf) UIManager.i.Transition(UIManager.i.Title, UIManager.i.Tutorial.gameObject);
+        else if(UIManager.i.Options.activeSelf) UIManager.i.Transition(UIManager.i.Options, UIManager.i.Tutorial.gameObject);
         await YarnSpinnerManager.i.StartConversation("Tutorial");
         isTutorialStarting = false;
         JsonManager.i.SaveFirstLaunch();
