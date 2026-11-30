@@ -9,6 +9,10 @@ public class KeySettingComponent : MonoBehaviour
     [SerializeField] private Text L2_Key_Text;
     [SerializeField] private Text R1_Key_Text;
     [SerializeField] private Text R2_Key_Text;
+    [SerializeField] private Text L1_Key_Text1;
+    [SerializeField] private Text L2_Key_Text1;
+    [SerializeField] private Text R1_Key_Text1;
+    [SerializeField] private Text R2_Key_Text1;
     int waitingType = -1;
     int clickedFrame;
     void OnEnable()
@@ -43,6 +47,10 @@ public class KeySettingComponent : MonoBehaviour
     }
     public void KeyTextSet()
     {
+        L1_Key_Text1.text = JudgeManager.i.L1_Key.ToString();
+        L2_Key_Text1.text = JudgeManager.i.L2_Key.ToString();
+        R1_Key_Text1.text = JudgeManager.i.R1_Key.ToString();
+        R2_Key_Text1.text = JudgeManager.i.R2_Key.ToString();
         L1_Key_Text.text = JudgeManager.i.L1_Key.ToString();
         L2_Key_Text.text = JudgeManager.i.L2_Key.ToString();
         R1_Key_Text.text = JudgeManager.i.R1_Key.ToString();
