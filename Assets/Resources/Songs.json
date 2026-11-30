@@ -4,6 +4,14 @@
         {
             "Name" : "SOUTHSIDE FREESTYLE",
             "Difficulty" : 3
+        },
+        {
+            "Name" : "골짜기",
+            "Difficulty" : 2
+        },
+        {
+            "Name" : "파란당팽이",
+            "Difficulty" : 2
         }
     ]
 }
