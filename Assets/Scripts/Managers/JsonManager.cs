@@ -161,4 +161,10 @@ public class JsonManager : MonoBehaviour
         string json = JsonUtility.ToJson(scoreList, true);
         File.WriteAllText(Application.persistentDataPath + "/Scores.json", json);
     }
+    public Sprite TakeSongImg(int index)
+    {
+        SongList list = TakeSongData();
+        Sprite img = Resources.Load<Sprite>("SongsImgs/" + list.Songs[index].Name);
+        return img;
+    }
 }
