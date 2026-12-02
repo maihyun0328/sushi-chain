@@ -2968,6 +2968,176 @@ MonoBehaviour:
     m_MipBias: 0
     m_VarianceClampScale: 0.9
     m_ContrastAdaptiveSharpening: 0
+--- !u!1 &342641573
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 342641574}
+  - component: {fileID: 342641576}
+  - component: {fileID: 342641575}
+  m_Layer: 5
+  m_Name: Text (Legacy)
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &342641574
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 342641573}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1147216502}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0, y: 0.5}
+  m_AnchorMax: {x: 0, y: 0.5}
+  m_AnchoredPosition: {x: 750, y: -1537}
+  m_SizeDelta: {x: 1500, y: 2000}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &342641575
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 342641573}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5f7201a12d95ffc409449d95f23cf332, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_Material: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_RaycastTarget: 1
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_FontData:
+    m_Font: {fileID: 12800000, guid: 18af02888e14b4a2c87663f8b46781c2, type: 3}
+    m_FontSize: 100
+    m_FontStyle: 0
+    m_BestFit: 1
+    m_MinSize: 1
+    m_MaxSize: 100
+    m_Alignment: 3
+    m_AlignByGeometry: 0
+    m_RichText: 1
+    m_HorizontalOverflow: 0
+    m_VerticalOverflow: 0
+    m_LineSpacing: 1
+  m_Text: '<color=#808080>Project Management</color>
+
+    Jaehyun Mo
+
+    Sungjae
+    Yoo
+
+
+    <color=#808080>Game Design</color>
+
+    Jaehyun Mo
+
+    Sungjae Yoo
+
+
+    <color=#808080>Programming</color>
+
+    Jaehyun
+    Mo
+
+
+    <color=#808080>UI & 2D Art</color>
+
+    Jaehyun Mo
+
+    Sungjae Yoo
+
+    Sungwoo
+    Choi
+
+
+    <color=#808080>Character Design & Creation</color>
+
+    Sungwoo Choi
+
+
+    <color=#808080>3D
+    Art</color>
+
+    Jaehyun Mo
+
+    Sungjae Yoo
+
+
+    <color=#808080>Visual Direction
+    & Animation</color>
+
+    Jaehyun Mo
+
+
+    <color=#808080>VFX</color>
+
+    Jaehyun
+    Mo
+
+
+    <color=#808080>Audio</color>
+
+    Sungjae Yoo
+
+
+    <color=#808080>Note
+    Chart Design</color>
+
+    Jaehyun Mo
+
+    Sungjae Yoo
+
+
+    <color=#808080>QA</color>
+
+    Jaehyun
+    Mo
+
+
+    <color=#808080>GitHub Version Control</color>
+
+    Jaehyun Mo
+
+
+    <color=#808080>Shaders
+    & Materials</color>
+
+    Jaehyun Mo
+
+
+    <color=#808080>Scene Composition</color>
+
+    Jaehyun
+    Mo
+
+    Sungjae Yoo'
+--- !u!222 &342641576
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 342641573}
+  m_CullTransparentMesh: 1
 --- !u!1 &349849627
 GameObject:
   m_ObjectHideFlags: 0
@@ -3780,6 +3950,81 @@ AudioSource:
     m_PreInfinity: 2
     m_PostInfinity: 2
     m_RotationOrder: 4
+--- !u!1 &439328013
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 439328014}
+  - component: {fileID: 439328016}
+  - component: {fileID: 439328015}
+  m_Layer: 5
+  m_Name: Image
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &439328014
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 439328013}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1147216502}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0.5, y: 0}
+  m_AnchorMax: {x: 0.5, y: 0}
+  m_AnchoredPosition: {x: 0, y: 61.575012}
+  m_SizeDelta: {x: 1920, y: 123.149994}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &439328015
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 439328013}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_Material: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_RaycastTarget: 1
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_Sprite: {fileID: 21300000, guid: c22300d6b5e9a4337868259abdf60965, type: 3}
+  m_Type: 0
+  m_PreserveAspect: 0
+  m_FillCenter: 1
+  m_FillMethod: 4
+  m_FillAmount: 1
+  m_FillClockwise: 1
+  m_FillOrigin: 0
+  m_UseSpriteMesh: 0
+  m_PixelsPerUnitMultiplier: 1
+--- !u!222 &439328016
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 439328013}
+  m_CullTransparentMesh: 1
 --- !u!1 &452994769
 GameObject:
   m_ObjectHideFlags: 0
@@ -10331,6 +10576,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1147216502}
   - component: {fileID: 1147216503}
+  - component: {fileID: 1147216504}
   m_Layer: 5
   m_Name: Credits
   m_TagString: Untagged
@@ -10351,6 +10597,8 @@ RectTransform:
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 1629560736}
+  - {fileID: 342641574}
+  - {fileID: 439328014}
   m_Father: {fileID: 838404687}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
@@ -10385,6 +10633,19 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
+--- !u!114 &1147216504
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1147216501}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 753ad24093b9f40bda72bb431f091e67, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  Credits: {fileID: 342641574}
 --- !u!1 &1153983391
 GameObject:
   m_ObjectHideFlags: 0
@@ -12172,10 +12433,6 @@ MonoBehaviour:
   - {fileID: 1788383157}
   - {fileID: 159334278}
   - {fileID: 461882492}
-  SongImgs:
-  - {fileID: 21300000, guid: 5c77fe303d61e4df7a3a5518ceb3677a, type: 3}
-  - {fileID: 21300000, guid: b6fbad91d9d8b4d7386e5a20a93bfc15, type: 3}
-  - {fileID: 21300000, guid: 6cfa15276e25b4fa5be128c4158f394e, type: 3}
   SongImgUI: {fileID: 62928994}
 --- !u!4 &1417694019
 Transform:
