@@ -161,12 +161,20 @@ public class GameManager : MonoBehaviour
     public void GameRestart()
     {
         ResumeGame();
+        GAME_STATUS tempStatus = GameStatus;
         ResetGame();
-        UIManager.i.GameStart(GameIndex);
+        switch(tempStatus)
+        {
+            case GAME_STATUS.GAMESTART:
+                UIManager.i.GameStart(GameIndex);
+                break;
+            case GAME_STATUS.TUTORIAL:
+                UIManager.i.TutorialGameStart();
+                break;
+        }
     }
     public void ResetGame()
     {
-        if(GameStatus == GAME_STATUS.TUTORIAL) return;
         GameStatus = GAME_STATUS.IDLE;
     }
     public void ToMainMenu()

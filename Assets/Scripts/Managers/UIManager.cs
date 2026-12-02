@@ -109,6 +109,10 @@ public class UIManager : MonoBehaviour
         Gauge.maxValue = 10;
         Gauge.value = 0;
         Combo.text = "";
+        Keys[0].text = JudgeManager.i.L1_Key.ToString();
+        Keys[1].text = JudgeManager.i.L2_Key.ToString();
+        Keys[2].text = JudgeManager.i.R1_Key.ToString();
+        Keys[3].text = JudgeManager.i.R2_Key.ToString();
         for(int i = 0; i < 3; i++)
         {
             Hearts[i].color = Color.white;
@@ -118,7 +122,6 @@ public class UIManager : MonoBehaviour
     public void GameClear()
     {
         Transition(GamePlay, GameResult, GAME_STATUS.GAMECLEAR);
-        GameManager.i.ResetGame();
     }
     public void GameOver()
     {
