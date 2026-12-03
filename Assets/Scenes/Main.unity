@@ -3002,8 +3002,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0.5}
   m_AnchorMax: {x: 0, y: 0.5}
-  m_AnchoredPosition: {x: 770, y: -1537}
-  m_SizeDelta: {x: 1500, y: 2000}
+  m_AnchoredPosition: {x: 770, y: -1700}
+  m_SizeDelta: {x: 1500, y: 2300}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &342641575
 MonoBehaviour:
@@ -3129,7 +3129,17 @@ MonoBehaviour:
     Jaehyun
     Mo
 
-    Sungjae Yoo'
+    Sungjae Yoo
+
+
+    <color=#808080>Composers</color>
+
+    BewhY
+
+    shinjihang
+
+    Seong
+    Choi'
 --- !u!222 &342641576
 CanvasRenderer:
   m_ObjectHideFlags: 0
@@ -3984,7 +3994,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0}
   m_AnchorMax: {x: 0.5, y: 0}
-  m_AnchoredPosition: {x: 0, y: 61.575012}
+  m_AnchoredPosition: {x: 0, y: 61.57495}
   m_SizeDelta: {x: 1920, y: 123.149994}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &439328015

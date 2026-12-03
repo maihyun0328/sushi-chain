@@ -4,8 +4,8 @@ using DG.Tweening;
 public class CreditsComponent : MonoBehaviour
 {
     [SerializeField] RectTransform Credits;
-    Vector2 FirstPos = new Vector2(770, -1537);
-    Vector2 LastPos = new Vector2(770,1543);
+    Vector2 FirstPos = new Vector2(770, -1700);
+    Vector2 LastPos = new Vector2(770,1700);
     const float SPEED = 30f;
     void OnEnable()
     {
