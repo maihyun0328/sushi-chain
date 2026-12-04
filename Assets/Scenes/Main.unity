@@ -3792,6 +3792,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: cce9e48f025bb4929914eff0afce4d28, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  text: {fileID: 1728315593}
 --- !u!114 &424820633
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -6143,8 +6144,8 @@ AudioSource:
   serializedVersion: 4
   OutputAudioMixerGroup: {fileID: 0}
   m_audioClip: {fileID: 0}
-  m_Resource: {fileID: 0}
-  m_PlayOnAwake: 1
+  m_Resource: {fileID: 8300000, guid: d7badd2867ab7452e98b2d850f1b5db2, type: 3}
+  m_PlayOnAwake: 0
   m_Volume: 1
   m_Pitch: 1
   Loop: 0

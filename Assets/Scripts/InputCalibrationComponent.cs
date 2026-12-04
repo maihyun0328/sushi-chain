@@ -1,6 +1,8 @@
 using System.Collections.Generic;
+using UnityEngine.UI;
 using Unity.Mathematics;
 using UnityEngine;
+using DG.Tweening;
 
 public class InputCalibrationComponent : MonoBehaviour
 {
@@ -11,10 +13,14 @@ public class InputCalibrationComponent : MonoBehaviour
     double lastBeatTime = -1;
     double timer;
     int scheduledCount;
+    bool isFinished;
     List<double> player_input = new List<double>();
+    [SerializeField] Text text;
 
     void OnEnable()
     {
+        isFinished = false;
+        text.text = "Press Space to the beat";
         player_input.Clear();
         scheduledCount = 0;
         lastBeatTime = -1;
@@ -27,8 +33,10 @@ public class InputCalibrationComponent : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
+        if(isFinished) return;
         if(scheduledCount >= COUNT)
         {
+            isFinished = true;
             Finish();
             return;
         }
@@ -55,11 +63,17 @@ public class InputCalibrationComponent : MonoBehaviour
     {
         player_input.Sort();
         GameManager.i.InputCalibration = COUNT % 2 == 0 ? (player_input[(COUNT / 2) - 1] + player_input[COUNT / 2]) / 2 : player_input[COUNT / 2];
-        UIManager.i.Options.SetActive(true);
-        gameObject.SetActive(false);
+        text.text = (GameManager.i.InputCalibration * 1000).ToString("F0") + "ms";
+        DOVirtual.DelayedCall(2, () =>
+        {
+            UIManager.i.Options.SetActive(true);
+            gameObject.SetActive(false);
+        });
     }
     void OnDisable()
     {
+        text.text = "Press Space to the beat";
         AudioManager.i.Metronome.Stop();
+        AudioManager.i.SetBGM();
     }
 }
