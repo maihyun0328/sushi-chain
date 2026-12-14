@@ -21,7 +21,7 @@ public class AudioManager : MonoBehaviour
     }
     void Start()
     {
-        
+        SetBGM();
     }
     public void SetBGM()
     {

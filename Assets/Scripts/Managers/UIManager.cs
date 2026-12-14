@@ -73,11 +73,7 @@ public class UIManager : MonoBehaviour
             obj = GamePlay;
             AudioManager.i.SetBGM();
         }
-        else if(Title.activeSelf) 
-        {
-            obj = Title;
-            AudioManager.i.SetBGM();
-        }
+        else if(Title.activeSelf) obj = Title;
         else return;
         Transition(obj, Menu);
     }
