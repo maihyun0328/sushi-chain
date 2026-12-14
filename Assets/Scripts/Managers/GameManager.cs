@@ -22,6 +22,7 @@ public class GameManager : MonoBehaviour
     }
     void Update()
     {
+        Debug.Log(Life);
         if(GameStatus != GAME_STATUS.GAMESTART && GameStatus != GAME_STATUS.TUTORIAL) return;
         if(Input.GetKeyDown(KeyCode.Escape))
         {
