@@ -60,13 +60,9 @@ public class PointManager : MonoBehaviour
         else
         {
             Bad++;
-            Score += 100;
             Combo = 0;
             result = JUDGE_RESULT.BAD;
         }
-
-        // 추후 여기서 UIManager에 판정 결과 전달
-        // UIManager.i.ShowJudge(result);
 
         return result;
     }
@@ -74,7 +70,6 @@ public class PointManager : MonoBehaviour
     {
         Miss++;
         Combo = 0;
-        // UIManager.i.ShowJudge(JUDGE_RESULT.MISS);
 
         return JUDGE_RESULT.MISS;
     }

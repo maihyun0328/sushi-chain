@@ -45,6 +45,7 @@ public class ShortNoteComponent : MonoBehaviour, INote
             Complete();
             return;
         }
+        else UIManager.i.SetPointUI(PointManager.i.GetPoint(1));
     }
     void MissCheck()
     {

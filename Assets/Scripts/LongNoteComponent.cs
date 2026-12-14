@@ -85,6 +85,7 @@ public class LongNoteComponent : MonoBehaviour, INote
             state = NOTE_STATE.HOLDING;
             return;
         }
+        else UIManager.i.SetPointUI(JUDGE_RESULT.BAD);
     }
 
     void CheckHolding()

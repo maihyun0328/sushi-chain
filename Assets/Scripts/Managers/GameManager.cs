@@ -8,7 +8,7 @@ public class GameManager : MonoBehaviour
     [SerializeField] public GameObject GamePlay;
     public GAME_DIFFICULTY GameDifficulty = GAME_DIFFICULTY.EASY;
     public GAME_STATUS GameStatus {get; private set;} = GAME_STATUS.IDLE;
-    public int Life;
+    public float Life;
     public Camera GameCamera;
     public ParticleSystem GameOverVFX;
     public int GameIndex;
@@ -47,7 +47,7 @@ public class GameManager : MonoBehaviour
     public void TutorialGameStart()
     {
         SushiPoolComponent.i.ReturnAllSushi();
-        Life = 3;
+        Life = 100;
         JsonManager.i.CurrentSongNote = JsonManager.i.TakeTutorial();
         JsonManager.i.NoteIndex = 0;
         PointManager.i.SetPoint();
@@ -73,7 +73,7 @@ public class GameManager : MonoBehaviour
     public void GameStart(int index)
     {
         SushiPoolComponent.i.ReturnAllSushi();
-        Life = 3;
+        Life = 100;
         GameIndex = index;
         SongList list = JsonManager.i.TakeSongData();
         JsonManager.i.CurrentSongNote = JsonManager.i.TakeSongNoteData(list.Songs[index].Name);

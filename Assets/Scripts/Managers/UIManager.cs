@@ -20,7 +20,6 @@ public class UIManager : MonoBehaviour
     public Text GameOverText;
     public Slider Gauge;
     public GameObject GaugeObj;
-    public Image[] Hearts;
     public GameObject PauseUI;
     public Sprite[] TutorialImgs;
     public Image Tutorial;
@@ -89,17 +88,13 @@ public class UIManager : MonoBehaviour
     public void GameStart(int index = 0)
     {
         Transition(Songs, GamePlay, GAME_STATUS.GAMESTART, index);
-        Gauge.maxValue = 10;
-        Gauge.value = 0;
+        Gauge.maxValue = 100;
+        Gauge.value = 100;
         Combo.text = "";
         Keys[0].text = JudgeManager.i.L1_Key.ToString();
         Keys[1].text = JudgeManager.i.L2_Key.ToString();
         Keys[2].text = JudgeManager.i.R1_Key.ToString();
         Keys[3].text = JudgeManager.i.R2_Key.ToString();
-        for(int i = 0; i < 3; i++)
-        {
-            Hearts[i].color = Color.white;
-        }
         GaugeObj.SetActive(false);
     }
     public void TutorialGameStart()
@@ -113,10 +108,6 @@ public class UIManager : MonoBehaviour
         Keys[1].text = JudgeManager.i.L2_Key.ToString();
         Keys[2].text = JudgeManager.i.R1_Key.ToString();
         Keys[3].text = JudgeManager.i.R2_Key.ToString();
-        for(int i = 0; i < 3; i++)
-        {
-            Hearts[i].color = Color.white;
-        }
         GaugeObj.SetActive(false);
     }
     public void GameClear()
@@ -138,22 +129,23 @@ public class UIManager : MonoBehaviour
         {
             case JUDGE_RESULT.PERFECT:
                 Combo.color = Perfect_Color;
-                SetLifeGauge(1);
+                SetLifeGauge(10);
                 break;
             case JUDGE_RESULT.GREAT:
                 Combo.color = Great_Color;
-                SetLifeGauge(0.5f);
+                SetLifeGauge(5);
                 break;
             case JUDGE_RESULT.GOOD:
                 Combo.color = Good_Color;
-                SetLifeGauge(0.25f);
+                SetLifeGauge(2.5f);
                 break;
             case JUDGE_RESULT.BAD:
                 Combo.color = Bad_Color;
+                RemoveLife(5);
                 break;
             case JUDGE_RESULT.MISS:
                 Combo.color = Miss_Color;
-                RemoveLife();
+                RemoveLife(20);
                 break;
         }
         Combo.text = judge_result.ToString() + "\nX" + PointManager.i.Combo;
@@ -203,25 +195,15 @@ public class UIManager : MonoBehaviour
     }
     public void SetLifeGauge(float value)
     {
-        if(GameManager.i.Life >= 3) return;
         Gauge.value += value;
-        if(Gauge.value >= Gauge.maxValue)
-        {
-            Gauge.value = 0;
-            AddLife();
-        }
+        GameManager.i.Life += value;
+        if(Gauge.value >= Gauge.maxValue) GaugeObj.SetActive(false);
     }
-    public void AddLife()
-    {
-        Hearts[GameManager.i.Life].color = Color.white;
-        GameManager.i.Life++;
-        if(GameManager.i.Life == 3) GaugeObj.SetActive(false);
-    }
-    public void RemoveLife()
+    public void RemoveLife(float value)
     {
         GaugeObj.SetActive(true);
-        GameManager.i.Life--;
-        Hearts[GameManager.i.Life].color = Color.black;
+        GameManager.i.Life -= value;
+        Gauge.value -= value;
     }
     public void SetImg(int index)
     {
