@@ -1,5 +1,4 @@
 using DG.Tweening;
-using UnityEditorInternal;
 using UnityEngine;
 
 public class GameManager : MonoBehaviour
@@ -23,7 +22,6 @@ public class GameManager : MonoBehaviour
     }
     void Update()
     {
-        if(Input.GetKeyDown(KeyCode.W)) AudioManager.i.StopSong();
         if(GameStatus != GAME_STATUS.GAMESTART && GameStatus != GAME_STATUS.TUTORIAL) return;
         if(Input.GetKeyDown(KeyCode.Escape))
         {
