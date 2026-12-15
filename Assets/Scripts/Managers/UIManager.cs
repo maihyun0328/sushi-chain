@@ -192,13 +192,13 @@ public class UIManager : MonoBehaviour
     public void SetLifeGauge(float value)
     {
         Gauge.value += value;
-        GameManager.i.Life += value;
+        GameManager.i.Life = Mathf.Clamp(GameManager.i.Life + value, GameManager.MIN_LIFE, GameManager.MAX_LIFE);
         if(Gauge.value >= Gauge.maxValue) GaugeObj.SetActive(false);
     }
     public void RemoveLife(float value)
     {
         GaugeObj.SetActive(true);
-        GameManager.i.Life -= value;
+        GameManager.i.Life = Mathf.Clamp(GameManager.i.Life - value, GameManager.MIN_LIFE, GameManager.MAX_LIFE);
         Gauge.value -= value;
     }
     public void SetImg(int index)

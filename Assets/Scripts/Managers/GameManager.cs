@@ -3,6 +3,8 @@ using UnityEngine;
 
 public class GameManager : MonoBehaviour
 {
+    public const float MAX_LIFE = 100f;
+    public const float MIN_LIFE = 0f;
     public static GameManager i;
     [SerializeField] public GameObject GamePlay;
     public GAME_DIFFICULTY GameDifficulty = GAME_DIFFICULTY.EASY;
