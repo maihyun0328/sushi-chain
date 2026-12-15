@@ -3,7 +3,7 @@
     [
         {
             "Name" : "SOUTHSIDE FREESTYLE",
-            "Difficulty" : 3
+            "Difficulty" : 4
         },
         {
             "Name" : "LEAVING THE VALLEY",
@@ -11,7 +11,7 @@
         },
         {
             "Name" : "BLUE SNAIL",
-            "Difficulty" : 2
+            "Difficulty" : 3
         }
     ]
 }
