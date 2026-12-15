@@ -3,7 +3,7 @@
 <<ImgChange YarnSpinnerManager 0>>
 <<wait 3>>
 <<ImgChange YarnSpinnerManager 1>>
-손님 : 저····여기가 초잡집 맞죠··?
+손님 : 저····여기가 초밥집 맞죠··?
 <<ImgChange YarnSpinnerManager 2>>
 주인공 : 어서오세요!! 초밥집 맞아요!
 손님 : 진짜로 초밥집····맞아요···?
