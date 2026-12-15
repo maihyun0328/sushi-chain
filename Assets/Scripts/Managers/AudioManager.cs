@@ -28,7 +28,6 @@ public class AudioManager : MonoBehaviour
         music.clip = BGM;
         AudioManager.i.music.loop = true;
         AudioManager.i.PlaySong();
-        Debug.Log(music.pitch);
     }
     public void ChangeSong(AudioClip audio)
     {
