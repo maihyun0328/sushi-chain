@@ -153,6 +153,7 @@ public class GameManager : MonoBehaviour
     }
     public void ResumeGame()
     {
+        AudioManager.i.PlayUI(AudioManager.i.Cancel);
         UIManager.i.PauseUI.SetActive(false);
         AudioManager.i.music.UnPause();
         Time.timeScale = 1f;
@@ -160,6 +161,7 @@ public class GameManager : MonoBehaviour
     }
     public void GameRestart()
     {
+        AudioManager.i.PlayUI(AudioManager.i.Cancel);
         ResumeGame();
         GAME_STATUS tempStatus = GameStatus;
         ResetGame();
@@ -180,6 +182,7 @@ public class GameManager : MonoBehaviour
     public void ToMainMenu()
     {
         SushiPoolComponent.i.ReturnAllSushi();
+        AudioManager.i.PlayUI(AudioManager.i.Cancel);
         AudioManager.i.ChangeSong(AudioManager.i.BGM);
         ResumeGame();
         ResetGame();
