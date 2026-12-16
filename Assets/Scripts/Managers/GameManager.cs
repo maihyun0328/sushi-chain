@@ -141,8 +141,8 @@ public class GameManager : MonoBehaviour
         else if(UIManager.i.Options.activeSelf) UIManager.i.Transition(UIManager.i.Options, UIManager.i.Tutorial.gameObject);
         await YarnSpinnerManager.i.StartConversation("Tutorial");
         isTutorialStarting = false;
-        JsonManager.i.SaveFirstLaunch();
-        UIManager.i.TutorialGameStart();
+        YarnSpinnerManager.i.dialogueRunner.gameObject.SetActive(false);
+        UIManager.i.Manual.SetActive(true);
     }
     public void PauseGame()
     {
@@ -193,5 +193,11 @@ public class GameManager : MonoBehaviour
     public void GameExit()
     {
         Application.Quit();
+    }
+
+    public void TutorialStart()
+    {
+        JsonManager.i.SaveFirstLaunch();
+        UIManager.i.TutorialGameStart();
     }
 }

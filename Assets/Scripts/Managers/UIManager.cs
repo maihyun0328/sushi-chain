@@ -30,6 +30,11 @@ public class UIManager : MonoBehaviour
     private Color Good_Color = new Color32(255, 217, 0, 255);
     private Color Bad_Color = new Color32(255, 51, 51, 255);
     private Color Miss_Color = new Color32(107, 88, 117, 255);
+    public GameObject Manual;
+    [SerializeField] private GameObject[] ManualPage;
+    private const int PAGE_COUNT = 4;
+    [SerializeField] private GameObject ManualLeft;
+    [SerializeField] private GameObject ManualRight;
     
     private bool IsTransitioning = false;
     
@@ -96,7 +101,6 @@ public class UIManager : MonoBehaviour
     public void TutorialGameStart()
     {
         Transition(Tutorial.gameObject, GamePlay, GAME_STATUS.TUTORIAL);
-        YarnSpinnerManager.i.dialogueRunner.gameObject.SetActive(false);
         Gauge.maxValue = 10;
         Gauge.value = 0;
         Combo.text = "";
@@ -208,5 +212,43 @@ public class UIManager : MonoBehaviour
     public void SetSongImg(int index)
     {
         SongImgUI.sprite = JsonManager.i.TakeSongImg(index);
+    }
+
+    public void SetManual(int dir)
+    {
+        int index = 0;
+        for (int i = 0; i < PAGE_COUNT; i++)
+        {
+            if (ManualPage[i].activeSelf)
+            {
+                index = i;
+                break;
+            }
+        }
+        Debug.Log(index);
+        switch (dir)
+        {
+            case 0:
+                ManualPage[index - 1].SetActive(true);
+                if (index - 1 == 0)
+                {
+                    ManualLeft.SetActive(false);
+                }
+                break;
+            case 1:
+                ManualLeft.SetActive(true);
+                if (index + 1 == PAGE_COUNT)
+                {
+                    ManualPage[0].SetActive(true);
+                    ManualPage[3].SetActive(false);
+                    ManualLeft.SetActive(false);
+                    Manual.SetActive(false);
+                    GameManager.i.TutorialStart();
+                    break;
+                }
+                ManualPage[index + 1].SetActive(true);
+                break;
+        }
+        ManualPage[index].SetActive(false);
     }
 }
