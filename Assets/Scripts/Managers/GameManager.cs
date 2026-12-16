@@ -1,3 +1,4 @@
+using System;
 using DG.Tweening;
 using UnityEngine;
 
@@ -44,6 +45,13 @@ public class GameManager : MonoBehaviour
         }
         if(!AudioManager.i.music.isPlaying && !IsPaused) UIManager.i.GameClear();
     }
+
+    private void OnApplicationFocus(bool hasFocus)
+    {
+        if (hasFocus || IsPaused) return;
+        if (GameStatus == GAME_STATUS.TUTORIAL || GameStatus == GAME_STATUS.GAMESTART) PauseGame();
+    }
+
     public void TutorialGameStart()
     {
         SushiPoolComponent.i.ReturnAllSushi();
