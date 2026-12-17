@@ -34,6 +34,8 @@ public class UIManager : MonoBehaviour
     [SerializeField] private GameObject[] ManualPage;
     private const int PAGE_COUNT = 4;
     [SerializeField] private GameObject ManualLeft;
+    [SerializeField] private Image ManualLeftImg;
+    [SerializeField] private Sprite BtnPressedImg;
     [SerializeField] private GameObject ManualRight;
     
     private bool IsTransitioning = false;
@@ -236,7 +238,6 @@ public class UIManager : MonoBehaviour
                 }
                 break;
             case 1:
-                ManualLeft.SetActive(true);
                 if (index + 1 == PAGE_COUNT)
                 {
                     ManualPage[0].SetActive(true);
@@ -245,6 +246,11 @@ public class UIManager : MonoBehaviour
                     Manual.SetActive(false);
                     GameManager.i.TutorialStart();
                     break;
+                }
+                else if (index == 0)
+                {
+                    ManualLeft.SetActive(true);
+                    ManualLeftImg.sprite = BtnPressedImg;
                 }
                 ManualPage[index + 1].SetActive(true);
                 break;
