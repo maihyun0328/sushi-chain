@@ -103,8 +103,8 @@ public class UIManager : MonoBehaviour
     public void TutorialGameStart()
     {
         Transition(Tutorial.gameObject, GamePlay, GAME_STATUS.TUTORIAL);
-        Gauge.maxValue = 10;
-        Gauge.value = 0;
+        Gauge.maxValue = 100;
+        Gauge.value = 100;
         Combo.text = "";
         Keys[0].text = JudgeManager.i.L1_Key.ToString();
         Keys[1].text = JudgeManager.i.L2_Key.ToString();
