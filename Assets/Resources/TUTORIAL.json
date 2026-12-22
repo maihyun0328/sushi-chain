@@ -1,0 +1,706 @@
+{
+    "Notes": [
+        {
+            "dir": 0,
+            "type": 0,
+            "StartTime": 4.062,
+            "EndTime": 0
+        },
+        {
+            "dir": 0,
+            "type": 1,
+            "StartTime": 5.187,
+            "EndTime": 0
+        },
+        {
+            "dir": 1,
+            "type": 2,
+            "StartTime": 6.312,
+            "EndTime": 0
+        },
+        {
+            "dir": 1,
+            "type": 3,
+            "StartTime": 7.437,
+            "EndTime": 0
+        },
+        {
+            "dir": 0,
+            "type": 0,
+            "StartTime": 9.687,
+            "EndTime": 10.812
+        },
+        {
+            "dir": 0,
+            "type": 1,
+            "StartTime": 13.062,
+            "EndTime": 14.187
+        },
+        {
+            "dir": 1,
+            "type": 2,
+            "StartTime": 16.437,
+            "EndTime": 17.562
+        },
+        {
+            "dir": 1,
+            "type": 3,
+            "StartTime": 19.812,
+            "EndTime": 20.937
+        },
+        {
+            "dir": 0,
+            "type": 0,
+            "StartTime": 22.062,
+            "EndTime": 0
+        },
+        {
+            "dir": 1,
+            "type": 2,
+            "StartTime": 23.187,
+            "EndTime": 0
+        },
+        {
+            "dir": 0,
+            "type": 1,
+            "StartTime": 24.312,
+            "EndTime": 0
+        },
+        {
+            "dir": 1,
+            "type": 3,
+            "StartTime": 25.437,
+            "EndTime": 0
+        },
+        {
+            "dir": 0,
+            "type": 0,
+            "StartTime": 26.562,
+            "EndTime": 0
+        },
+        {
+            "dir": 0,
+            "type": 1,
+            "StartTime": 27.687,
+            "EndTime": 0
+        },
+        {
+            "dir": 1,
+            "type": 2,
+            "StartTime": 28.812,
+            "EndTime": 0
+        },
+        {
+            "dir": 1,
+            "type": 3,
+            "StartTime": 29.937,
+            "EndTime": 0
+        },
+        {
+            "dir": 0,
+            "type": 0,
+            "StartTime": 31.062,
+            "EndTime": 31.625
+        },
+        {
+            "dir": 1,
+            "type": 2,
+            "StartTime": 32.187,
+            "EndTime": 0
+        },
+        {
+            "dir": 0,
+            "type": 1,
+            "StartTime": 34.437,
+            "EndTime": 0
+        },
+        {
+            "dir": 1,
+            "type": 3,
+            "StartTime": 35.562,
+            "EndTime": 0
+        },
+        {
+            "dir": 0,
+            "type": 0,
+            "StartTime": 36.687,
+            "EndTime": 0
+        },
+        {
+            "dir": 0,
+            "type": 1,
+            "StartTime": 37.812,
+            "EndTime": 0
+        },
+        {
+            "dir": 1,
+            "type": 2,
+            "StartTime": 38.937,
+            "EndTime": 0
+        },
+        {
+            "dir": 1,
+            "type": 3,
+            "StartTime": 39.499,
+            "EndTime": 0
+        },
+        {
+            "dir": 1,
+            "type": 3,
+            "StartTime": 40.062,
+            "EndTime": 0
+        },
+        {
+            "dir": 0,
+            "type": 0,
+            "StartTime": 41.187,
+            "EndTime": 0
+        },
+        {
+            "dir": 1,
+            "type": 2,
+            "StartTime": 42.312,
+            "EndTime": 0
+        },
+        {
+            "dir": 0,
+            "type": 1,
+            "StartTime": 43.437,
+            "EndTime": 0
+        },
+        {
+            "dir": 1,
+            "type": 3,
+            "StartTime": 44.562,
+            "EndTime": 0
+        },
+        {
+            "dir": 0,
+            "type": 0,
+            "StartTime": 46.812,
+            "EndTime": 0
+        },
+        {
+            "dir": 0,
+            "type": 1,
+            "StartTime": 47.937,
+            "EndTime": 0
+        },
+        {
+            "dir": 1,
+            "type": 2,
+            "StartTime": 49.062,
+            "EndTime": 0
+        },
+        {
+            "dir": 1,
+            "type": 3,
+            "StartTime": 50.187,
+            "EndTime": 0
+        },
+        {
+            "dir": 0,
+            "type": 0,
+            "StartTime": 51.312,
+            "EndTime": 0
+        },
+        {
+            "dir": 1,
+            "type": 2,
+            "StartTime": 52.437,
+            "EndTime": 52.999
+        },
+        {
+            "dir": 0,
+            "type": 1,
+            "StartTime": 53.562,
+            "EndTime": 0
+        },
+        {
+            "dir": 1,
+            "type": 3,
+            "StartTime": 54.687,
+            "EndTime": 0
+        },
+        {
+            "dir": 0,
+            "type": 0,
+            "StartTime": 55.812,
+            "EndTime": 0
+        },
+        {
+            "dir": 0,
+            "type": 1,
+            "StartTime": 56.937,
+            "EndTime": 0
+        },
+        {
+            "dir": 1,
+            "type": 2,
+            "StartTime": 60.312,
+            "EndTime": 0
+        },
+        {
+            "dir": 1,
+            "type": 3,
+            "StartTime": 61.437,
+            "EndTime": 0
+        },
+        {
+            "dir": 0,
+            "type": 0,
+            "StartTime": 62.562,
+            "EndTime": 0
+        },
+        {
+            "dir": 1,
+            "type": 2,
+            "StartTime": 63.687,
+            "EndTime": 0
+        },
+        {
+            "dir": 0,
+            "type": 1,
+            "StartTime": 64.812,
+            "EndTime": 0
+        },
+        {
+            "dir": 1,
+            "type": 3,
+            "StartTime": 65.937,
+            "EndTime": 0
+        },
+        {
+            "dir": 0,
+            "type": 0,
+            "StartTime": 66.499,
+            "EndTime": 0
+        },
+        {
+            "dir": 0,
+            "type": 0,
+            "StartTime": 67.062,
+            "EndTime": 0
+        },
+        {
+            "dir": 0,
+            "type": 1,
+            "StartTime": 68.187,
+            "EndTime": 0
+        },
+        {
+            "dir": 1,
+            "type": 2,
+            "StartTime": 69.312,
+            "EndTime": 0
+        },
+        {
+            "dir": 1,
+            "type": 3,
+            "StartTime": 70.437,
+            "EndTime": 0
+        },
+        {
+            "dir": 0,
+            "type": 0,
+            "StartTime": 72.687,
+            "EndTime": 0
+        },
+        {
+            "dir": 1,
+            "type": 2,
+            "StartTime": 73.812,
+            "EndTime": 0
+        },
+        {
+            "dir": 0,
+            "type": 1,
+            "StartTime": 74.937,
+            "EndTime": 75.499
+        },
+        {
+            "dir": 1,
+            "type": 3,
+            "StartTime": 76.062,
+            "EndTime": 0
+        },
+        {
+            "dir": 0,
+            "type": 0,
+            "StartTime": 77.187,
+            "EndTime": 0
+        },
+        {
+            "dir": 0,
+            "type": 1,
+            "StartTime": 78.312,
+            "EndTime": 0
+        },
+        {
+            "dir": 1,
+            "type": 2,
+            "StartTime": 79.437,
+            "EndTime": 0
+        },
+        {
+            "dir": 1,
+            "type": 3,
+            "StartTime": 80.562,
+            "EndTime": 0
+        },
+        {
+            "dir": 0,
+            "type": 0,
+            "StartTime": 81.687,
+            "EndTime": 0
+        },
+        {
+            "dir": 1,
+            "type": 2,
+            "StartTime": 82.812,
+            "EndTime": 0
+        },
+        {
+            "dir": 0,
+            "type": 1,
+            "StartTime": 86.187,
+            "EndTime": 0
+        },
+        {
+            "dir": 1,
+            "type": 3,
+            "StartTime": 87.312,
+            "EndTime": 0
+        },
+        {
+            "dir": 0,
+            "type": 0,
+            "StartTime": 88.437,
+            "EndTime": 0
+        },
+        {
+            "dir": 0,
+            "type": 1,
+            "StartTime": 89.562,
+            "EndTime": 0
+        },
+        {
+            "dir": 1,
+            "type": 2,
+            "StartTime": 90.687,
+            "EndTime": 0
+        },
+        {
+            "dir": 1,
+            "type": 3,
+            "StartTime": 91.812,
+            "EndTime": 0
+        },
+        {
+            "dir": 0,
+            "type": 0,
+            "StartTime": 92.937,
+            "EndTime": 0
+        },
+        {
+            "dir": 0,
+            "type": 1,
+            "StartTime": 93.499,
+            "EndTime": 0
+        },
+        {
+            "dir": 1,
+            "type": 2,
+            "StartTime": 94.062,
+            "EndTime": 0
+        },
+        {
+            "dir": 0,
+            "type": 1,
+            "StartTime": 95.187,
+            "EndTime": 0
+        },
+        {
+            "dir": 1,
+            "type": 3,
+            "StartTime": 96.312,
+            "EndTime": 96.874
+        },
+        {
+            "dir": 0,
+            "type": 0,
+            "StartTime": 99.687,
+            "EndTime": 0
+        },
+        {
+            "dir": 0,
+            "type": 1,
+            "StartTime": 100.812,
+            "EndTime": 0
+        },
+        {
+            "dir": 1,
+            "type": 2,
+            "StartTime": 101.937,
+            "EndTime": 0
+        },
+        {
+            "dir": 1,
+            "type": 3,
+            "StartTime": 103.062,
+            "EndTime": 0
+        },
+        {
+            "dir": 0,
+            "type": 0,
+            "StartTime": 104.187,
+            "EndTime": 0
+        },
+        {
+            "dir": 1,
+            "type": 2,
+            "StartTime": 105.312,
+            "EndTime": 0
+        },
+        {
+            "dir": 0,
+            "type": 1,
+            "StartTime": 106.437,
+            "EndTime": 0
+        },
+        {
+            "dir": 1,
+            "type": 3,
+            "StartTime": 107.562,
+            "EndTime": 0
+        },
+        {
+            "dir": 0,
+            "type": 0,
+            "StartTime": 108.687,
+            "EndTime": 0
+        },
+        {
+            "dir": 0,
+            "type": 1,
+            "StartTime": 109.812,
+            "EndTime": 0
+        },
+        {
+            "dir": 1,
+            "type": 2,
+            "StartTime": 113.187,
+            "EndTime": 0
+        },
+        {
+            "dir": 1,
+            "type": 3,
+            "StartTime": 114.312,
+            "EndTime": 0
+        },
+        {
+            "dir": 0,
+            "type": 0,
+            "StartTime": 115.437,
+            "EndTime": 0
+        },
+        {
+            "dir": 1,
+            "type": 2,
+            "StartTime": 116.562,
+            "EndTime": 0
+        },
+        {
+            "dir": 0,
+            "type": 1,
+            "StartTime": 117.687,
+            "EndTime": 0
+        },
+        {
+            "dir": 1,
+            "type": 3,
+            "StartTime": 118.812,
+            "EndTime": 0
+        },
+        {
+            "dir": 0,
+            "type": 0,
+            "StartTime": 119.937,
+            "EndTime": 120.499
+        },
+        {
+            "dir": 1,
+            "type": 2,
+            "StartTime": 120.499,
+            "EndTime": 0
+        },
+        {
+            "dir": 0,
+            "type": 1,
+            "StartTime": 121.062,
+            "EndTime": 0
+        },
+        {
+            "dir": 1,
+            "type": 2,
+            "StartTime": 122.187,
+            "EndTime": 0
+        },
+        {
+            "dir": 1,
+            "type": 3,
+            "StartTime": 123.312,
+            "EndTime": 0
+        },
+        {
+            "dir": 0,
+            "type": 0,
+            "StartTime": 126.687,
+            "EndTime": 0
+        },
+        {
+            "dir": 1,
+            "type": 2,
+            "StartTime": 127.812,
+            "EndTime": 0
+        },
+        {
+            "dir": 0,
+            "type": 1,
+            "StartTime": 128.937,
+            "EndTime": 0
+        },
+        {
+            "dir": 1,
+            "type": 3,
+            "StartTime": 130.062,
+            "EndTime": 0
+        },
+        {
+            "dir": 0,
+            "type": 0,
+            "StartTime": 131.187,
+            "EndTime": 0
+        },
+        {
+            "dir": 0,
+            "type": 1,
+            "StartTime": 132.312,
+            "EndTime": 0
+        },
+        {
+            "dir": 1,
+            "type": 2,
+            "StartTime": 133.437,
+            "EndTime": 0
+        },
+        {
+            "dir": 1,
+            "type": 3,
+            "StartTime": 134.562,
+            "EndTime": 0
+        },
+        {
+            "dir": 0,
+            "type": 0,
+            "StartTime": 135.687,
+            "EndTime": 0
+        },
+        {
+            "dir": 1,
+            "type": 2,
+            "StartTime": 136.812,
+            "EndTime": 0
+        },
+        {
+            "dir": 0,
+            "type": 1,
+            "StartTime": 140.187,
+            "EndTime": 0
+        },
+        {
+            "dir": 1,
+            "type": 3,
+            "StartTime": 141.312,
+            "EndTime": 0
+        },
+        {
+            "dir": 0,
+            "type": 0,
+            "StartTime": 142.437,
+            "EndTime": 0
+        },
+        {
+            "dir": 0,
+            "type": 1,
+            "StartTime": 143.562,
+            "EndTime": 144.125
+        },
+        {
+            "dir": 1,
+            "type": 2,
+            "StartTime": 144.687,
+            "EndTime": 0
+        },
+        {
+            "dir": 1,
+            "type": 3,
+            "StartTime": 145.812,
+            "EndTime": 0
+        },
+        {
+            "dir": 0,
+            "type": 0,
+            "StartTime": 146.937,
+            "EndTime": 0
+        },
+        {
+            "dir": 1,
+            "type": 3,
+            "StartTime": 147.5,
+            "EndTime": 0
+        },
+        {
+            "dir": 1,
+            "type": 2,
+            "StartTime": 148.062,
+            "EndTime": 0
+        },
+        {
+            "dir": 0,
+            "type": 1,
+            "StartTime": 149.187,
+            "EndTime": 0
+        },
+        {
+            "dir": 1,
+            "type": 3,
+            "StartTime": 150.312,
+            "EndTime": 0
+        },
+        {
+            "dir": 0,
+            "type": 0,
+            "StartTime": 153.687,
+            "EndTime": 0
+        },
+        {
+            "dir": 0,
+            "type": 1,
+            "StartTime": 154.812,
+            "EndTime": 0
+        },
+        {
+            "dir": 1,
+            "type": 2,
+            "StartTime": 155.937,
+            "EndTime": 0
+        },
+        {
+            "dir": 1,
+            "type": 3,
+            "StartTime": 157.062,
+            "EndTime": 0
+        }
+    ]
+}
