@@ -51,7 +51,7 @@ public class KeyboardScrollComponent : MonoBehaviour
             for(int j = 1; j <= STAR_COUNT; j++)
             {
                 Stars[j - 1] = Song.transform.GetChild(j).GetComponent<Image>();
-                if(j > SongsInfo.Songs[i].Difficulty) Stars[j - 1].color = Color.black;
+                if(j > SongsInfo.Songs[i].Difficulty) Stars[j - 1].color = Color.gray;
             }
         }
         ArrowTargetPosition = Arrow.transform.position;
