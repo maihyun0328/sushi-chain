@@ -9,7 +9,9 @@ public class KeyboardScrollComponent : MonoBehaviour
     int MaximumIndex = 4;
     int SongsCount;
     SongList SongsInfo;
-    ScoreList ScoreInfo;
+    ScoreList ScoreInfo; 
+    Vector2 INIT_ARROW = new Vector2(610, 866);
+    Vector2 INIT_CONTENT = new Vector2(0, 0);
     const float SPEED = 10f;
     const int SCROLL_STEP = 130;
     const float OFFSET = 0.1f;
@@ -66,9 +68,17 @@ public class KeyboardScrollComponent : MonoBehaviour
         GameStartCheck();
         Move();
         ArrowCheck();
-        if((Input.GetKeyDown(KeyCode.W) || Input.GetKeyDown(KeyCode.UpArrow)) && index != 0)
+        if((Input.GetKeyDown(KeyCode.W) || Input.GetKeyDown(KeyCode.UpArrow)))
         {
-            if(index == MinimumIndex)
+            if (index == 0)
+            {
+                index = SongsCount;
+                MaximumIndex = Mathf.Max(4, index - 1);
+                MinimumIndex = Mathf.Max(0, MaximumIndex - VISIBLE_SONG_COUNT + 1);
+                ArrowTargetPosition = INIT_ARROW + Vector2.down * Mathf.Min(SCROLL_STEP * (VISIBLE_SONG_COUNT - 1), SCROLL_STEP * MaximumIndex);
+                ContentTargetPosition = INIT_CONTENT + Vector2.up * (MinimumIndex * SCROLL_STEP);
+            }
+            else if(index == MinimumIndex)
             {
                 MinimumIndex--;
                 MaximumIndex--;
@@ -82,9 +92,17 @@ public class KeyboardScrollComponent : MonoBehaviour
             AudioManager.i.PlayUI(AudioManager.i.SongScroll);
             SetSong();
         }
-        if((Input.GetKeyDown(KeyCode.S) || Input.GetKeyDown(KeyCode.DownArrow)) && index != SongsCount - 1)
+        if((Input.GetKeyDown(KeyCode.S) || Input.GetKeyDown(KeyCode.DownArrow)))
         {
-            if(index == MaximumIndex)
+            if (index >= SongsCount - 1)
+            {
+                index = -1;
+                MinimumIndex = 0;
+                MaximumIndex = VISIBLE_SONG_COUNT - 1;
+                ArrowTargetPosition = INIT_ARROW;
+                ContentTargetPosition = INIT_CONTENT;
+            }
+            else if(index == MaximumIndex)
             {
                 MinimumIndex++;
                 MaximumIndex++;

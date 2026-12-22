@@ -12,6 +12,30 @@
         {
             "Name" : "BLUE SNAIL",
             "Difficulty" : 3
+        },
+        {
+            "Name" : "SOUTHSIDE FREESTYLE",
+            "Difficulty" : 4
+        },
+        {
+            "Name" : "LEAVING THE VALLEY",
+            "Difficulty" : 2
+        },
+        {
+            "Name" : "BLUE SNAIL",
+            "Difficulty" : 3
+        },
+        {
+            "Name" : "SOUTHSIDE FREESTYLE",
+            "Difficulty" : 4
+        },
+        {
+            "Name" : "LEAVING THE VALLEY",
+            "Difficulty" : 2
+        },
+        {
+            "Name" : "BLUE SNAIL",
+            "Difficulty" : 3
         }
     ]
 }
