@@ -15,6 +15,7 @@ public class AudioManager : MonoBehaviour
     public AudioClip Cancel;
     public AudioClip SongScroll;
     public AudioClip GameClear;
+    public AudioClip Explosion;
     void Awake()
     {
         i = this;

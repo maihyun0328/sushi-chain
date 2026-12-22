@@ -115,6 +115,7 @@ public class GameManager : MonoBehaviour
             DOVirtual.DelayedCall(0.9f, () =>
             {
                 SushiPoolComponent.i.ReturnAllSushi();
+                AudioManager.i.PlaySFX(AudioManager.i.Explosion);
                 GamePlay.SetActive(false);
                 UIManager.i.GamePlay.SetActive(false);
                 GameOverVFX.Play();
