@@ -75,7 +75,7 @@ public class KeyboardScrollComponent : MonoBehaviour
                 index = SongsCount;
                 MaximumIndex = Mathf.Max(4, index - 1);
                 MinimumIndex = Mathf.Max(0, MaximumIndex - VISIBLE_SONG_COUNT + 1);
-                ArrowTargetPosition = INIT_ARROW + Vector2.down * Mathf.Min(SCROLL_STEP * (VISIBLE_SONG_COUNT - 1), SCROLL_STEP * MaximumIndex);
+                ArrowTargetPosition = INIT_ARROW + Vector2.down * Mathf.Min(SCROLL_STEP * (VISIBLE_SONG_COUNT - 1), SCROLL_STEP * (index - 1));
                 ContentTargetPosition = INIT_CONTENT + Vector2.up * (MinimumIndex * SCROLL_STEP);
             }
             else if(index == MinimumIndex)
